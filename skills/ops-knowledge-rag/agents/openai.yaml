@@ -1,0 +1,4 @@
+interface:
+  display_name: "问题知识库检索 V2"
+  short_description: "本地检索项目历史，关联原文、失败尝试、验证记录和回退结果"
+  default_prompt: "请使用 $ops-knowledge-rag 核对相似问题的原文和后续结果，指出本次可复用的方案及限制。"

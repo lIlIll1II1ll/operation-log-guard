@@ -1,0 +1,4 @@
+interface:
+  display_name: "操作日志守卫 V2"
+  short_description: "按风险查历史、校验备份，串联改动、验证、回退与后续复测"
+  default_prompt: "请使用 $operation-log-guard 判断本次改动风险，先查相似失败和回退，按权限完成备份、验证与记录。"

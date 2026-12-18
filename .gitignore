@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+/backups/
+/dist/
+/docs/operations.md
+/docs/operations/
+/docs/问题处理记录.md
+/docs/问题处理记录/
+/docs/cases.json
+*.zip
+*.log
